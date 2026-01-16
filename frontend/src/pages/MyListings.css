@@ -1,0 +1,371 @@
+.my-listings-page {
+  max-width: 1200px;
+  margin: 0 auto;
+  padding: 2rem;
+}
+
+.my-listings-page h1,
+.my-listings-page h2 {
+  color: #000000;
+  margin-bottom: 2rem;
+  font-weight: 700;
+}
+
+.my-listings-page h1 {
+  font-size: 2.5rem;
+  text-align: center;
+  border-bottom: 3px solid #000000;
+  padding-bottom: 1rem;
+}
+
+.my-listings-page h2 {
+  margin-top: 3rem;
+  padding-top: 2rem;
+  border-top: 2px solid #e0e0e0;
+  font-size: 2rem;
+}
+
+.car-list {
+  display: grid;
+  grid-template-columns: repeat(auto-fill, minmax(300px, 1fr));
+  gap: 2rem;
+  margin-bottom: 3rem;
+}
+
+.listing-card {
+  background-color: #ffffff;
+  border: 2px solid #000000;
+  border-radius: 8px;
+  overflow: hidden;
+  transition: all 0.3s;
+}
+
+.listing-card:hover {
+  transform: translateY(-5px);
+  box-shadow: 0 8px 20px rgba(0, 0, 0, 0.15);
+}
+
+.listing-card img {
+  width: 100%;
+  height: 200px;
+  object-fit: cover;
+  background-color: #f5f5f5;
+  transition: transform 0.3s;
+}
+
+.listing-card:hover img {
+  transform: scale(1.05);
+}
+
+.listing-info {
+  padding: 1.5rem;
+}
+
+.listing-info h3 {
+  font-size: 1.3rem;
+  margin-bottom: 0.5rem;
+  color: #000000;
+  font-weight: 600;
+}
+
+.listing-info p {
+  color: #666666;
+  margin-bottom: 0.5rem;
+  line-height: 1.6;
+}
+
+.listing-status {
+  display: inline-block;
+  padding: 0.3rem 0.8rem;
+  border-radius: 4px;
+  font-size: 0.85rem;
+  font-weight: 500;
+  margin-top: 0.5rem;
+}
+
+.listing-status.available {
+  background-color: #e8f5e9;
+  color: #2e7d32;
+}
+
+.listing-status.unavailable {
+  background-color: #ffebee;
+  color: #c62828;
+}
+
+.listing-actions {
+  display: flex;
+  gap: 0.5rem;
+  margin-top: 1rem;
+}
+
+.btn-edit,
+.btn-delete {
+  flex: 1;
+  padding: 0.8rem;
+  border: none;
+  border-radius: 4px;
+  cursor: pointer;
+  font-size: 0.95rem;
+  font-weight: 600;
+  transition: all 0.3s;
+  text-transform: uppercase;
+  letter-spacing: 0.3px;
+}
+
+.btn-edit {
+  background-color: #000000;
+  color: #ffffff;
+}
+
+.btn-edit:hover {
+  background-color: #333333;
+  transform: translateY(-2px);
+}
+
+.btn-delete {
+  background-color: #ff4444;
+  color: #ffffff;
+}
+
+.btn-delete:hover {
+  background-color: #cc0000;
+  transform: translateY(-2px);
+}
+
+.no-listings {
+  text-align: center;
+  padding: 3rem;
+  background-color: #f9f9f9;
+  border-radius: 8px;
+  border: 1px dashed #cccccc;
+  color: #666666;
+  font-size: 1.1rem;
+}
+
+.rental-requests {
+  display: grid;
+  gap: 1.5rem;
+}
+
+.rental-card {
+  background-color: #ffffff;
+  border: 2px solid #000000;
+  border-radius: 8px;
+  padding: 2rem;
+  transition: all 0.3s;
+}
+
+.rental-card:hover {
+  box-shadow: 0 4px 15px rgba(0, 0, 0, 0.1);
+}
+
+.rental-card h3 {
+  font-size: 1.5rem;
+  margin-bottom: 1rem;
+  color: #000000;
+  font-weight: 600;
+  border-bottom: 2px solid #f0f0f0;
+  padding-bottom: 0.5rem;
+}
+
+.rental-card p {
+  margin-bottom: 0.8rem;
+  color: #333333;
+  line-height: 1.6;
+}
+
+.rental-card strong {
+  color: #000000;
+  font-weight: 600;
+  margin-right: 0.5rem;
+}
+
+.rental-status {
+  display: inline-block;
+  padding: 0.4rem 1rem;
+  border-radius: 20px;
+  font-size: 0.9rem;
+  font-weight: 600;
+  text-transform: uppercase;
+  margin-bottom: 1rem;
+}
+
+.rental-status.pending {
+  background-color: #fff3e0;
+  color: #ef6c00;
+}
+
+.rental-status.approved {
+  background-color: #e8f5e9;
+  color: #2e7d32;
+}
+
+.rental-status.rejected {
+  background-color: #ffebee;
+  color: #c62828;
+}
+
+.rental-status.completed {
+  background-color: #e3f2fd;
+  color: #1565c0;
+}
+
+.rental-status.cancelled {
+  background-color: #f5f5f5;
+  color: #616161;
+}
+
+.rental-info-grid {
+  display: grid;
+  grid-template-columns: repeat(2, 1fr);
+  gap: 1rem;
+  margin: 1rem 0;
+  padding: 1rem;
+  background-color: #fafafa;
+  border-radius: 4px;
+}
+
+.rental-actions {
+  display: flex;
+  gap: 1rem;
+  margin-top: 1.5rem;
+  padding-top: 1.5rem;
+  border-top: 2px solid #f0f0f0;
+}
+
+.btn-approve,
+.btn-reject,
+.btn-contact {
+  flex: 1;
+  padding: 0.8rem;
+  border: none;
+  border-radius: 4px;
+  cursor: pointer;
+  font-size: 1rem;
+  font-weight: 600;
+  transition: all 0.3s;
+  text-transform: uppercase;
+  letter-spacing: 0.3px;
+}
+
+.btn-approve {
+  background-color: #4caf50;
+  color: #ffffff;
+}
+
+.btn-approve:hover {
+  background-color: #45a049;
+  transform: translateY(-2px);
+  box-shadow: 0 4px 8px rgba(76, 175, 80, 0.3);
+}
+
+.btn-reject {
+  background-color: #f44336;
+  color: #ffffff;
+}
+
+.btn-reject:hover {
+  background-color: #da190b;
+  transform: translateY(-2px);
+  box-shadow: 0 4px 8px rgba(244, 67, 54, 0.3);
+}
+
+.btn-contact {
+  background-color: #2196f3;
+  color: #ffffff;
+}
+
+.btn-contact:hover {
+  background-color: #1976d2;
+  transform: translateY(-2px);
+}
+
+.empty-state {
+  text-align: center;
+  padding: 3rem;
+  background-color: #f9f9f9;
+  border-radius: 8px;
+  border: 1px dashed #cccccc;
+}
+
+.empty-state h3 {
+  color: #666666;
+  margin-bottom: 1rem;
+  font-size: 1.3rem;
+}
+
+.empty-state p {
+  color: #999999;
+  margin-bottom: 1.5rem;
+}
+
+.btn-add-car {
+  display: inline-block;
+  padding: 0.8rem 2rem;
+  background-color: #000000;
+  color: #ffffff;
+  text-decoration: none;
+  border-radius: 4px;
+  font-weight: 600;
+  transition: all 0.3s;
+}
+
+.btn-add-car:hover {
+  background-color: #333333;
+  transform: translateY(-2px);
+}
+
+/* Responsive Design */
+@media (max-width: 768px) {
+  .my-listings-page {
+    padding: 1.5rem 1rem;
+  }
+
+  .my-listings-page h1 {
+    font-size: 2rem;
+  }
+
+  .my-listings-page h2 {
+    font-size: 1.5rem;
+  }
+
+  .car-list {
+    grid-template-columns: repeat(auto-fill, minmax(250px, 1fr));
+    gap: 1.5rem;
+  }
+
+  .rental-card {
+    padding: 1.5rem;
+  }
+
+  .rental-info-grid {
+    grid-template-columns: 1fr;
+  }
+
+  .rental-actions {
+    flex-direction: column;
+  }
+
+  .listing-actions {
+    flex-direction: column;
+  }
+}
+
+@media (max-width: 480px) {
+  .my-listings-page h1 {
+    font-size: 1.5rem;
+  }
+
+  .car-list {
+    grid-template-columns: 1fr;
+  }
+
+  .rental-card {
+    padding: 1rem;
+  }
+
+  .rental-card h3 {
+    font-size: 1.2rem;
+  }
+}

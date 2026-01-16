@@ -1,0 +1,329 @@
+.car-details-page {
+  max-width: 1200px;
+  margin: 0 auto;
+  padding: 2rem;
+  display: grid;
+  grid-template-columns: 1fr 1fr;
+  gap: 3rem;
+}
+
+.car-images {
+  display: flex;
+  flex-direction: column;
+  gap: 1rem;
+}
+
+.main-image {
+  position: relative;
+  overflow: hidden;
+  border-radius: 8px;
+}
+
+.main-image img {
+  width: 100%;
+  height: 400px;
+  object-fit: cover;
+  border: 2px solid #000000;
+  border-radius: 8px;
+  transition: transform 0.3s;
+}
+
+.main-image:hover img {
+  transform: scale(1.02);
+}
+
+.image-gallery {
+  display: grid;
+  grid-template-columns: repeat(4, 1fr);
+  gap: 0.5rem;
+}
+
+.image-gallery img {
+  width: 100%;
+  height: 120px;
+  object-fit: cover;
+  border: 1px solid #cccccc;
+  border-radius: 4px;
+  cursor: pointer;
+  transition: all 0.3s;
+}
+
+.image-gallery img:hover {
+  border-color: #000000;
+  transform: translateY(-2px);
+  box-shadow: 0 4px 8px rgba(0, 0, 0, 0.1);
+}
+
+.image-gallery img.active {
+  border: 2px solid #000000;
+}
+
+.car-details {
+  display: flex;
+  flex-direction: column;
+}
+
+.car-details h1 {
+  font-size: 2.5rem;
+  margin-bottom: 1.5rem;
+  color: #000000;
+  font-weight: 700;
+  border-bottom: 3px solid #000000;
+  padding-bottom: 1rem;
+}
+
+.detail-row {
+  display: flex;
+  justify-content: space-between;
+  padding: 1rem 0;
+  border-bottom: 1px solid #eeeeee;
+  align-items: center;
+}
+
+.detail-row span {
+  color: #666666;
+  font-weight: 500;
+  font-size: 0.95rem;
+}
+
+.detail-row strong {
+  color: #000000;
+  font-size: 1.05rem;
+}
+
+.detail-row p {
+  color: #333333;
+  line-height: 1.6;
+  margin: 0;
+  text-align: right;
+  max-width: 60%;
+}
+
+.car-details h3 {
+  margin-top: 2rem;
+  margin-bottom: 1rem;
+  color: #000000;
+  font-size: 1.5rem;
+  font-weight: 600;
+  border-bottom: 2px solid #f0f0f0;
+  padding-bottom: 0.5rem;
+}
+
+.owner-info {
+  background-color: #f5f5f5;
+  padding: 1.5rem;
+  border-radius: 8px;
+  border: 1px solid #e0e0e0;
+}
+
+.owner-info p {
+  margin-bottom: 0.8rem;
+  color: #333333;
+  line-height: 1.6;
+}
+
+.owner-info strong {
+  color: #000000;
+  font-weight: 600;
+}
+
+.btn-rent {
+  width: 100%;
+  padding: 1rem;
+  background-color: #000000;
+  color: #ffffff;
+  border: none;
+  border-radius: 4px;
+  font-size: 1.1rem;
+  font-weight: 600;
+  cursor: pointer;
+  margin-top: 2rem;
+  transition: all 0.3s;
+  text-transform: uppercase;
+  letter-spacing: 0.5px;
+}
+
+.btn-rent:hover {
+  background-color: #333333;
+  transform: translateY(-2px);
+  box-shadow: 0 4px 12px rgba(0, 0, 0, 0.2);
+}
+
+.btn-rent:active {
+  transform: translateY(0);
+}
+
+.btn-rent:disabled {
+  background-color: #cccccc;
+  cursor: not-allowed;
+  transform: none;
+}
+
+.rental-form {
+  background-color: #f9f9f9;
+  padding: 2rem;
+  border-radius: 8px;
+  margin-top: 2rem;
+  border: 2px solid #000000;
+  animation: slideDown 0.3s ease-out;
+}
+
+@keyframes slideDown {
+  from {
+    opacity: 0;
+    transform: translateY(-10px);
+  }
+  to {
+    opacity: 1;
+    transform: translateY(0);
+  }
+}
+
+.rental-form h3 {
+  margin-top: 0;
+  margin-bottom: 1.5rem;
+  border-bottom: none;
+  font-size: 1.3rem;
+}
+
+.rental-form input,
+.rental-form textarea {
+  width: 100%;
+  padding: 0.8rem;
+  margin-bottom: 1rem;
+  border: 1px solid #cccccc;
+  border-radius: 4px;
+  font-size: 1rem;
+  transition: border-color 0.3s;
+}
+
+.rental-form input:focus,
+.rental-form textarea:focus {
+  outline: none;
+  border-color: #000000;
+  box-shadow: 0 0 0 2px rgba(0, 0, 0, 0.1);
+}
+
+.rental-form label {
+  display: block;
+  margin-bottom: 0.5rem;
+  color: #333333;
+  font-weight: 500;
+  font-size: 0.95rem;
+}
+
+.rental-summary {
+  background-color: #ffffff;
+  padding: 1rem;
+  border-radius: 4px;
+  margin-bottom: 1rem;
+  border: 1px solid #e0e0e0;
+}
+
+.rental-summary p {
+  margin: 0.5rem 0;
+  color: #333333;
+}
+
+.rental-summary .total {
+  font-size: 1.2rem;
+  font-weight: bold;
+  color: #000000;
+  margin-top: 1rem;
+  padding-top: 1rem;
+  border-top: 2px solid #e0e0e0;
+}
+
+.documents-section {
+  margin-top: 2rem;
+  padding: 1.5rem;
+  background-color: #fafafa;
+  border-radius: 8px;
+  border: 1px solid #e0e0e0;
+}
+
+.documents-section h4 {
+  margin-bottom: 1rem;
+  color: #000000;
+  font-size: 1.1rem;
+}
+
+.document-link {
+  display: inline-block;
+  padding: 0.5rem 1rem;
+  background-color: #000000;
+  color: #ffffff;
+  text-decoration: none;
+  border-radius: 4px;
+  margin-right: 0.5rem;
+  margin-bottom: 0.5rem;
+  font-size: 0.9rem;
+  transition: background-color 0.3s;
+}
+
+.document-link:hover {
+  background-color: #333333;
+}
+
+/* Responsive Design */
+@media (max-width: 768px) {
+  .car-details-page {
+    grid-template-columns: 1fr;
+    gap: 2rem;
+    padding: 1.5rem 1rem;
+  }
+
+  .car-details h1 {
+    font-size: 2rem;
+  }
+
+  .main-image img {
+    height: 300px;
+  }
+
+  .image-gallery {
+    grid-template-columns: repeat(2, 1fr);
+  }
+
+  .detail-row {
+    flex-direction: column;
+    align-items: flex-start;
+    gap: 0.5rem;
+  }
+
+  .detail-row p {
+    max-width: 100%;
+    text-align: left;
+  }
+
+  .rental-form {
+    padding: 1.5rem;
+  }
+}
+
+@media (max-width: 480px) {
+  .car-details h1 {
+    font-size: 1.5rem;
+  }
+
+  .main-image img {
+    height: 250px;
+  }
+
+  .image-gallery {
+    grid-template-columns: 1fr 1fr;
+  }
+
+  .image-gallery img {
+    height: 100px;
+  }
+
+  .rental-form {
+    padding: 1rem;
+  }
+
+  .btn-rent {
+    padding: 0.9rem;
+    font-size: 1rem;
+  }
+}
